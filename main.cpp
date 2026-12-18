@@ -27,6 +27,15 @@ void drawBoard(const std::vector<std::vector<char>>& board)
 int main()
 {
 	std::vector<std::vector<char>> board(boardHeight, std::vector<char>(boardWidth, '.'));
+	int pieceX = 0;
+	int pieceY = 0;
+	board[1][0] = '#';
+	board[0][1] = '#';
+	board[1][1] = '#';
+	board[0][0] = '#';
+
+
+
 	drawBoard(board);
 	
 
